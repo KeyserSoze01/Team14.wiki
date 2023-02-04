@@ -1,1 +1,48 @@
-Welcome to the Team14 wiki!
+Welcome to the Team14 wiki consisted by Daniel Shelby, Milton Lewis, Justin Pettiss, Tony Ruiz.
+
+***
+
+## Meeting 1
+
+**Date**: 02/03/2023.
+
+**Recorder**: Tony Ruiz.
+
+**Meeting Time**: 02/03, Friday, 4:30pm (CT) over Zoom.
+
+**Attendance**: Daniel Shelby, Justin Pettiss, Tony Ruiz.
+
+**Absent**: Milton Lewis (due to work).
+
+**Report of Accomplishments**: 
+
+We agreed on the type of E-Commerce application we will develop and what language will be used. Each person was assigned a task (issues on github), where a task consists of writing a section for the SRS. Milton was assigned to issue #7, Daniel was assigned to issue #6, Justin was assigned to issue #5, and Tony was assigned to issue #4.
+
+**Discussion Items**:
+
+Justin updated the README a little bit to include our names.
+
+Daniel offered his thoughts on the issues we were assigned and added information to the process of working.
+
+Tony talked about a way of evenly dividing the work and created the issues on github.                                                                                             
+
+When deciding on the division of the SRS documentation, we agreed to assign a section to each member. Since there are five sections and we are four members, we will work on each section individually and finish the last section as a group. Once we push our sections to the repository, we will discuss them and offer suggestions or agreements. We decided that our E-Commerce Web Application will focus on books as the products. Not like Barnes and Noble, but rather like Kindle.
+	
+Figured out next meeting, which will be held on 02/07 but constant communication goes via GroupMe.
+
+**Next meeting**:
+
+* Discuss SRS sections written by each member.
+
+* Discuss a project name.
+
+* Discuss questions that may rise.
+
+***
+
+## Meeting 2
+
+**Date**: 02/07/2023.
+
+
+
