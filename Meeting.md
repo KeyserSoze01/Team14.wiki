@@ -44,5 +44,42 @@ Figured out next meeting, which will be held on 02/07 but constant communication
 
 **Date**: 02/07/2023.
 
+**Recorder**: Tony Ruiz.
+
+**Meeting Time**: 02/07, Tuesday, 4:35pm (CT) over Zoom.
+
+**Attendance**: Daniel Shelby, Justin Pettiss, Milton Lewis, Tony Ruiz.
+
+**Report of Accomplishments**: 
+
+We went over the SRS and checked whether each member had completed their assigned section.
+
+**Discussion Items**:
+
+Justin commented on the section he completed.
+
+Daniel commented on his section.
+
+Tony talked about his section.
+
+Milton also talked about his section.                                                                                    
+
+We agreed on having Justin, the team lead, submit the SRS once everything was written accordingly in a document.
+	
+Figured out next meeting, which will be held on 02/10 but constant communication goes via GroupMe.
+
+**Next meeting**:
+
+* Discuss final touches for Sprint 1.
+
+* Discuss a project name.
+
+* Discuss first steps for Sprint 2.
+
+***
+
+
+
+
 
 
