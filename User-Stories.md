@@ -1,9 +1,9 @@
 User Stories
 
-As a new user, I want to be able to create an account so I can purchase and save books.
+As a new user, I want to be able to create an account so I can purchase, sell, and save books.
 - The user should be able to enter personal information (e.g. name, email, password) and create an account.
 - The user should receive a confirmation email after creating an account.
-- The user should be able to log in to their account to purchase and save books.
+- The user should be able to log in to their account to purchase, sell, and save books.
 
 As a book lover, I want to be able to search for books based on various criteria (e.g. title, author, genre) so I can easily find books I'm interested in.
 - The user should be able to search for books using various criteria (e.g. title, author, genre).
