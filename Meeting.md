@@ -78,6 +78,28 @@ Figured out next meeting, which will be held on 02/10 but constant communication
 
 ***
 
+## Meeting 3
+
+**Date**: 02/17/2023.
+
+**Recorder**: Tony Ruiz.
+
+**Meeting Time**: 02/17, Friday, 4:30pm (CT) over Zoom.
+
+**Attendance**: Daniel Shelby, Justin Pettiss, Milton Lewis, Tony Ruiz.
+
+**Report of Accomplishments**: 
+
+We divided the work for sprint 2 in equal parts. Since there are 4 models required for sprint 2, and there are 4 members, each member will complete a model. Tony will do behavioral modeling; Milton will do class-based modeling; Justin will do scenario-based modeling; Daniel will do functional modeling. We are using draw.io to draw the models. The user stories can be found in the wiki of our repository as well as in srs documentation.
+
+**Discussion Items**:
+
+Issues were created and assigned to each member, where an issue consists of the model required for sprint 2.                                                                                        
+
+When deciding on the division of the work, we used a spinning wheel to decide which member got which model. We all agreed on that idea.
+
+We gave ourselves one week to finish the models. After that week, we will verify our models and continue to work on the rest of the requirements for sprint 2.
+	
 
 
 
