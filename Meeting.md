@@ -99,7 +99,42 @@ Issues were created and assigned to each member, where an issue consists of the 
 When deciding on the division of the work, we used a spinning wheel to decide which member got which model. We all agreed on that idea.
 
 We gave ourselves one week to finish the models. After that week, we will verify our models and continue to work on the rest of the requirements for sprint 2.
+
+***
+
+## Meeting 4
+
+**Date**: 03/07/2023.
+
+**Recorder**: Tony Ruiz.
+
+**Meeting Time**: 03/07, Tuesday, 5:00pm (CT) over Zoom.
+
+**Attendance**: Daniel Shelby, Justin Pettiss, Milton Lewis, Tony Ruiz.
+
+**Report of Accomplishments**: 
+
+We went over our model diagrams.
+
+**Discussion Items**:
+
+Justin showed his diagram.
+
+Daniel showed his diagram.
+
+Tony showed his diagram.
+
+Milton showed his diagram.                                                                                   
+
+We updated the readme. Made sure all diagrams were done according to our user stories.
 	
+Figured out next meeting. We used lab time to meet for this week. We also attended Sprint Review on 3/10.
+
+**Next meeting**:
+
+* Discuss development plans.
+
+***
 
 
 
